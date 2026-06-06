@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Arrays/Arrays.csproj" />
+    <Project Path="src/HashTables/HashTables.csproj" Id="21dcae73-1ac9-4c07-89e9-068ee3aa1da1" />
+    <Project Path="src/LinkedLists/LinkedLists.csproj" />
+    <Project Path="src/Queues/Queues.csproj" />
+    <Project Path="src/Recursion/Recursion.csproj" Id="81feea34-a02d-4fcc-aebe-b7a2832fd5b1" />
+    <Project Path="src/Stacks/Stacks.csproj" />
+    <Project Path="src/Trees/Trees.csproj" Id="5b287249-7304-4f72-b3b4-44c4b4016aed" />
+  </Folder>
+</Solution>
